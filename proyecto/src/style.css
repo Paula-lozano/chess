@@ -1,0 +1,42 @@
+body {
+    background: #222;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+#board {
+    width: 480px;
+    height: 480px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    border: 5px solid #333;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    position: relative;
+}
+
+.white {
+    background: #eee;
+}
+
+.black {
+    background: #769656;
+}
+
+.piece {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.piece-text {
+    font-size: 48px;
+    text-align: center;
+    line-height: 80px; /* mismo tamaño del cuadrado */
+    user-select: none;
+}
